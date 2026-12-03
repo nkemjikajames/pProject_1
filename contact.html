@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101322">
+  <title>Contact | Hello, you.</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; overflow-x: hidden; padding: 7rem 1.25rem 4rem; color: #f8f7ff; background: radial-gradient(ellipse at 18% 20%, #5836a955 0, transparent 38%), radial-gradient(ellipse at 85% 78%, #087e8b44 0, transparent 38%), linear-gradient(135deg, #101322, #171b30 60%, #101922); }
+    nav { position: fixed; z-index: 2; top: 1.5rem; left: 50%; transform: translateX(-50%); display: flex; gap: .4rem; padding: .4rem; border: 1px solid #ffffff20; border-radius: 999px; background: #15182acc; backdrop-filter: blur(14px); }
+    nav a { padding: .65rem 1rem; border-radius: 999px; color: #d6d4e2; text-decoration: none; font-size: .85rem; transition: background .2s, color .2s; }
+    nav a:hover, nav a[aria-current="page"] { color: #fff; background: #ffffff18; }
+    main { width: min(90vw, 760px); padding: clamp(2rem, 8vw, 5rem); border: 1px solid #ffffff20; border-radius: 32px; background: linear-gradient(145deg, #ffffff0e, #ffffff05); box-shadow: 0 30px 100px #0005, inset 0 1px #ffffff18; backdrop-filter: blur(18px); animation: arrive .8s ease both; }
+    .eyebrow { margin: 0 0 1rem; color: #c3b9ec; font-size: .75rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(3rem, 9vw, 5.5rem); line-height: 1; letter-spacing: -.07em; }
+    h1 span { color: transparent; background: linear-gradient(100deg, #f7d982, #ffb8d1 48%, #a8b2ff); -webkit-background-clip: text; background-clip: text; }
+    .copy { max-width: 540px; margin: 1.6rem 0 0; color: #c6c8d7; font-size: clamp(1rem, 2.5vw, 1.15rem); line-height: 1.8; }
+    .contact-card { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; padding: 1.25rem 1.4rem; border: 1px solid #ffffff18; border-radius: 18px; background: #ffffff08; }
+    .contact-card p { margin: 0; color: #c6c8d7; line-height: 1.6; }
+    .contact-card strong { display: block; color: #fff; font-size: 1rem; }
+    .button { display: inline-block; padding: .8rem 1.15rem; border-radius: 999px; color: #171426; background: linear-gradient(100deg, #f7d982, #ffb8d1); text-decoration: none; font-weight: 700; font-size: .9rem; transition: transform .2s, box-shadow .2s; }
+    .button:hover { transform: translateY(-2px); box-shadow: 0 8px 26px #ffb8d144; }
+    .hint { margin: 1rem 0 0; color: #ffffff70; font-size: .8rem; line-height: 1.6; }
+    footer { position: fixed; bottom: 1.4rem; color: #ffffff70; font-size: .75rem; letter-spacing: .08em; }
+    @keyframes arrive { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }
+  </style>
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="hello.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+  <main>
+    <p class="eyebrow">Say hello</p>
+    <h1>Let’s start<br><span>a conversation.</span></h1>
+    <p class="copy">Have a thought, a question, or a bright idea to share? I’d love to hear from you.</p>
+    <div class="contact-card">
+      <p><strong>Send a note</strong>Replace the sample address with your own.</p>
+      <a class="button" href="mailto:hello@example.com">Email me&nbsp; ↗</a>
+    </div>
+    <p class="hint">The email link currently uses hello@example.com as a sample address. Update it in this file to use your real contact email.</p>
+  </main>
+  <footer>MADE FOR A GOOD DAY&nbsp; ✧</footer>
+</body>
+</html>
